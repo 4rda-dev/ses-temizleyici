@@ -1,0 +1,62 @@
+Ses Temizleyici
+Copyright (c) 2026 @4rda.dev. Tüm hakları saklıdır. / All rights reserved.
+
+--------------------------------------------------------------------------
+TÜRKÇE
+--------------------------------------------------------------------------
+
+Bu yazılım ve kaynak kodu (bundan sonra "Yazılım") @4rda.dev'in mülküdür.
+Kaynak kodun herkese açık olarak görülebilmesi, hiçbir kullanım hakkı
+vermez.
+
+@4rda.dev'in önceden verilmiş yazılı izni olmadan Yazılımı ya da herhangi
+bir bölümünü:
+
+  - kopyalamak, çoğaltmak veya yeniden dağıtmak,
+  - değiştirmek, uyarlamak, türev çalışmalar oluşturmak,
+  - başka bir yazılımın içinde kullanmak,
+  - satmak, kiralamak, alt lisanslamak veya ticari amaçla kullanmak
+
+yasaktır.
+
+İzin verilenler: @4rda.dev'in resmî olarak yayımladığı kurulum dosyalarını
+indirip kendi bilgisayarınıza kurmak ve kişisel olarak kullanmak.
+
+Yazılımın içinde yer alan üçüncü taraf bileşenler (ör.
+@sapphi-red/web-noise-suppressor, Electron, Barlow ve Open Sans yazı
+tipleri) kendi lisanslarına tabidir; bu lisans onları kapsamaz.
+
+YAZILIM "OLDUĞU GİBİ" SUNULUR; AÇIK YA DA ÖRTÜLÜ HİÇBİR GARANTİ VERİLMEZ.
+@4rda.dev, YAZILIMIN KULLANIMINDAN DOĞAN HİÇBİR ZARARDAN SORUMLU TUTULAMAZ.
+
+İzin talepleri için: https://github.com/4rda-dev
+
+--------------------------------------------------------------------------
+ENGLISH
+--------------------------------------------------------------------------
+
+This software and its source code (the "Software") are the property of
+@4rda.dev. The source code being publicly visible does not grant any
+rights to use it.
+
+Without the prior written permission of @4rda.dev, you may not, in whole
+or in part:
+
+  - copy, reproduce or redistribute the Software,
+  - modify, adapt or create derivative works of the Software,
+  - incorporate the Software into other software,
+  - sell, rent, sublicense or otherwise use the Software commercially.
+
+Permitted: downloading the installers officially published by @4rda.dev,
+installing them on your own computer and using them personally.
+
+Third-party components included in the Software (e.g.
+@sapphi-red/web-noise-suppressor, Electron, the Barlow and Open Sans
+fonts) are subject to their own licenses and are not covered by this
+license.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL @4rda.dev BE LIABLE FOR ANY DAMAGES ARISING
+FROM THE USE OF THE SOFTWARE.
+
+Permission requests: https://github.com/4rda-dev
