@@ -1,4 +1,6 @@
-# Ses Temizleyici
+# SoundLess
+
+*(Eski adı: Ses Temizleyici)*
 
 Windows ve Linux için mikrofon gürültü temizleyici. Mikrofonundaki arka plan gürültüsünü, yankıyı ve ani sesleri (alkış, klavye, ıslık) gerçek zamanlı siler; temiz sesi sanal bir mikrofon üzerinden Discord, Zoom, OBS gibi programlara gönderir (Windows'ta **VB-CABLE**, Linux'ta uygulamanın kendi oluşturduğu sanal mikrofon).
 
@@ -12,7 +14,8 @@ Windows ve Linux için mikrofon gürültü temizleyici. Mikrofonundaki arka plan
 - **Ses paneli:** ses dosyalarını sanal mikrofondan çal (kırpma, ses seviyesi, hız, kategori)
 - **Dosya temizleme:** kayıtlı bir ses/video dosyasını temizleyip WAV olarak kaydet
 - **Görünüm:** 6 tema (Stüdyo, Hacker, Terminal, Neon, Gündüz, Sade); her temada istediğin renk; 3 dizilim (Stüdyo, Yan panel, Kompakt)
-- **Açılış ekranı ve otomatik güncelleme:** her açılışta güncellemeleri denetler. Windows'ta yeni sürümü kendisi indirip kurar, Linux'ta sorar ve `.deb` dosyasını indirir
+- **Ekran yayınına karışmaz:** Discord'da ekran paylaşırken izleyenler sesini iki kez duymaz (Windows)
+- **Zorunlu güncelleme:** yeni sürüm çıkınca eski sürüm kullanılamaz. Uygulama açılışta ve çalışırken denetler; Windows'ta yeni sürümü kendisi indirip kurar (çalışırken 10 dakika önceden haber verir), Linux'ta `.deb` dosyasını indirir
 - Sistem tepsisinde çalışma ve bilgisayar açılınca başlatma
 - Hafif: tepsideyken bir çekirdeğin ~%2'si, pencere açıkken ~%5–7'si
 
@@ -20,7 +23,7 @@ Windows ve Linux için mikrofon gürültü temizleyici. Mikrofonundaki arka plan
 
 Kurulum dosyaları [Releases](https://github.com/4rda-dev/ses-temizleyici/releases/latest) sayfasında (her sürümde en altta GitHub'ın kendiliğinden eklediği "Source code" dosyaları yalnızca bu README'yi ve lisansı içerir):
 
-- **Windows:** `Ses-Temizleyici-Kurulum-<sürüm>.exe` — indir ve çalıştır. Dosya imzasız olduğu için Windows "bilinmeyen yayımcı" uyarısı verebilir: **Ek bilgi → Yine de çalıştır**.
+- **Windows:** `SoundLess-Kurulum-<sürüm>.exe` — indir ve çalıştır. Dosya imzasız olduğu için Windows "bilinmeyen yayımcı" uyarısı verebilir: **Ek bilgi → Yine de çalıştır**.
 - **Linux (Debian, Ubuntu, Kali):** `ses-temizleyici_<sürüm>_amd64.deb` — `sudo apt install ./ses-temizleyici_<sürüm>_amd64.deb`
 
 ## Gereksinimler
